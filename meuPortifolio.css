@@ -1,0 +1,77 @@
+*{ 
+
+    margin: 0; 
+
+    padding: 0; 
+
+} body{ 
+
+    font-size: 16px; 
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+
+    background-color: #c4c4c4; 
+} 
+h1{
+    color: #252525;
+    font-size: 40px;
+}
+h2{
+    color: #0066cc;
+}
+h3{
+    color: #ffffff;
+}
+
+#header{ 
+
+    background-color: #0066cc; 
+
+    padding: 15px; 
+
+    text-align: center; 
+} 
+
+#logo, #menu{
+    padding: 10px;
+}
+
+#header a:link, #header a:visited{
+    color: #ffffff;
+    padding: 8px 12px;
+}
+#header a:hover{
+    color: #0066cc;
+    background: #ffffff;
+    text-decoration: none;
+}
+.white{
+    color: #ffffff;
+}
+
+#content{
+    width: 920;
+    margin: auto;
+    padding: 15px;
+    background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ), url("Wallpaper.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.post{
+    padding: 20px;
+    margin-bottom: 600px;
+    text-align: center
+
+}
+#footer{
+    clear: both;
+    text-align: center;
+    padding: 15px;
+    background: #0066cc;
+    color:#ffffff;
+}
